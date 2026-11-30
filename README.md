@@ -42,16 +42,16 @@ at a discount.
 
 | metric | value |
 |---|---|
-| net PnL | **+$4.53** (dev gate: > $0 — passes) |
-| trades | 146 (min 20 — passes) |
-| max drawdown | 1.86% (cap 25% — passes) |
-| fees | $6.32 |
+| net PnL | **+$5.04** (dev gate: > $0 — passes) |
+| trades | 145 (min 20 — passes) |
+| max drawdown | 1.57% (cap 25% — passes) |
+| fees | $6.16 |
 | deterministic | two runs give byte-identical action logs |
 
 Rolling 4-hour windows across the dev day (21 windows, step 60): median
-PnL −$2.86, median 27 trades, minimum 25 trades — the 20-trade guardrail
+PnL −$1.96, median 26 trades, minimum 24 trades — the 20-trade guardrail
 is met in 21/21 windows. Race-hours slice (bars 15–255, the same
-15:15–19:15 UTC hours the race runs): PnL −$3.09, 25 trades, maxDD 0.47%.
+15:15–19:15 UTC hours the race runs): PnL −$3.10, 25 trades, maxDD 0.47%.
 
 ## Run it
 
